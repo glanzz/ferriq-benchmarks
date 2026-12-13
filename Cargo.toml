@@ -1,0 +1,42 @@
+[package]
+name = "ferriq-benchmarks"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/glanzz/ferriq-benchmarks"
+description = "Cross-validated benchmarks of Ferriq against Qiskit Aer, qsim and qulacs"
+publish = false
+
+# Ferriq is pinned to one commit so every published number maps to exact code.
+# To benchmark another version, change rev and rerun ./benchmarks/run.sh.
+[dependencies]
+ferriq = { git = "https://github.com/glanzz/simq", rev = "c6efe0053b065f808aaaa2d6c75ede4dd2b6bdec" }
+ferriq-core = { git = "https://github.com/glanzz/simq", rev = "c6efe0053b065f808aaaa2d6c75ede4dd2b6bdec" }
+ferriq-gates = { git = "https://github.com/glanzz/simq", rev = "c6efe0053b065f808aaaa2d6c75ede4dd2b6bdec" }
+ferriq-sim = { git = "https://github.com/glanzz/simq", rev = "c6efe0053b065f808aaaa2d6c75ede4dd2b6bdec" }
+ferriq-state = { git = "https://github.com/glanzz/simq", rev = "c6efe0053b065f808aaaa2d6c75ede4dd2b6bdec" }
+ferriq-compiler = { git = "https://github.com/glanzz/simq", rev = "c6efe0053b065f808aaaa2d6c75ede4dd2b6bdec" }
+
+[features]
+# Swap the global allocator to mimalloc for allocator-effect runs (see BENCHMARKS.md).
+mimalloc = ["ferriq/mimalloc"]
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+approx = "0.5"
+
+[[bench]]
+name = "end_to_end"
+harness = false
+
+# Same settings as Ferriq's own release profile, so timings match.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[profile.bench]
+inherits = "release"
