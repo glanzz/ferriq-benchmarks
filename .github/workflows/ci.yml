@@ -16,3 +16,17 @@ jobs:
         run: cargo test
       - name: Build benches and cross-check example
         run: cargo build --release --benches --examples
+
+  qasmbench:
+    name: QASMBench small set matches Qiskit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Qiskit
+        run: pip install qiskit numpy
+      - name: Run the check
+        run: ./qasmbench/run.sh small

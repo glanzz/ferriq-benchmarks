@@ -47,13 +47,42 @@ run that part from a Ferriq checkout.
 - `examples/xcheck_bench.rs`: prints Ferriq's values for cross-validation
 - `benchmarks/`: the Qiskit, qsim and qulacs baselines, the comparison script
   and the chart generators
+- `qasmbench/`: the QASMBench correctness check against Qiskit
+
+## Correctness on QASMBench
+
+`qasmbench/` checks Ferriq's answers on a standard circuit set,
+[QASMBench](https://github.com/pnnl/QASMBench). It reads each circuit with
+Ferriq's OpenQASM 2 importer, simulates it with the default settings, and
+compares the final state with Qiskit's, up to a global phase, to 1e-8.
+
+```bash
+./qasmbench/run.sh small    # or medium, or all; a second argument caps the qubit count (default 22)
+```
+
+It needs a Rust toolchain, git and Python 3 with `qiskit`. The script clones
+QASMBench at a pinned commit into `qasmbench/target/` and exits with an error
+if any circuit differs. This check pins its own Ferriq commit (in
+`qasmbench/Cargo.toml`), because the importer landed after the commit the
+timings were measured at.
+
+Last run, at Ferriq `a1d4077`:
+
+| Set | Matched Qiskit | Rejected by the importer |
+| --- | --- | --- |
+| small | 67 of 67 | 18 |
+| medium (the 26 of up to 22 qubits that it reads) | 26 of 26 | 9 |
+
+The rejected files either use features the importer doesn't support yet
+(`reset`, `if`, or gates after a measurement) or are malformed in ways Qiskit
+also rejects.
 
 ## Planned
 
-Standard circuit sets alongside the custom workloads, so results can be
-compared with numbers others publish: [QASMBench](https://github.com/pnnl/QASMBench)
-(small and medium sets) and [MQT Bench](https://github.com/munich-quantum-toolkit/bench)
-(qubit-scaling sweeps). Ferriq needs an OpenQASM 2 importer first.
+Timings on standard circuit sets alongside the custom workloads, so results
+can be compared with numbers others publish: QASMBench (small and medium sets)
+and [MQT Bench](https://github.com/munich-quantum-toolkit/bench) (qubit-scaling
+sweeps).
 
 ## Adding a simulator
 

@@ -1,0 +1,16 @@
+[package]
+name = "ferriq-qasmbench"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+description = "Checks Ferriq's final states on QASMBench circuits against Qiskit"
+publish = false
+
+# Pinned separately from the timing harness: the timing numbers were measured at
+# c6efe00, and the OpenQASM importer this check needs landed later.
+[dependencies]
+ferriq = { git = "https://github.com/glanzz/simq", rev = "a1d4077fadc810e0078b220f8bcf7eb2d8a6b6e0" }
+
+[profile.release]
+opt-level = 3
