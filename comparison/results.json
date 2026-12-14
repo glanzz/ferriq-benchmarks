@@ -1,0 +1,1460 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "machine": "x86_64",
+    "cpus": 4,
+    "versions": {
+      "Ferriq": "0.1.0",
+      "Qiskit Aer": "0.18.4",
+      "qsim": "0.22.1",
+      "Qulacs": "0.6.14",
+      "PennyLane Lightning": "0.45.0",
+      "Spinoza": "0.5.1",
+      "panta-sim": "1.10.0",
+      "PRISM-Q": "0.39.0"
+    },
+    "repeats": 3
+  },
+  "results": [
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "Ferriq",
+      "ms": 1.7018690000440984,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "Qiskit Aer",
+      "ms": 4.756320999831587,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "qsim",
+      "ms": 1.6771450000305776,
+      "error": 5.160110183588529e-08,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "Qulacs",
+      "ms": 0.46823299999232404,
+      "error": 3.3306690738754696e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "PennyLane Lightning",
+      "ms": 5.046514000014213,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "Spinoza",
+      "ms": 0.48327399986192177,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "panta-sim",
+      "ms": 0.2499509998870053,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 12,
+      "gates": 90,
+      "simulator": "PRISM-Q",
+      "ms": 0.17313800003648794,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "Ferriq",
+      "ms": 30.743454999992537,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "Qiskit Aer",
+      "ms": 18.557174000079613,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "qsim",
+      "ms": 4.531972999984646,
+      "error": 1.8842847619993108e-06,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "Qulacs",
+      "ms": 4.9120380001568265,
+      "error": 1.1102230246251565e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "PennyLane Lightning",
+      "ms": 13.168071000109194,
+      "error": 1.1102230246251565e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "Spinoza",
+      "ms": 9.889752999924895,
+      "error": 0.9072208411834688,
+      "correct": false
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "panta-sim",
+      "ms": 4.7407140000359504,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 16,
+      "gates": 152,
+      "simulator": "PRISM-Q",
+      "ms": 2.0015120001062314,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "Ferriq",
+      "ms": 413.2736760000171,
+      "error": 3.552713678800501e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "Qiskit Aer",
+      "ms": 166.43608300000778,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "qsim",
+      "ms": 47.822257000007085,
+      "error": 3.958817045446317e-05,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "Qulacs",
+      "ms": 107.95003499993072,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "PennyLane Lightning",
+      "ms": 197.7554229999896,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "Spinoza",
+      "ms": 119.16165799993905,
+      "error": 0.9369743121384161,
+      "correct": false
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "panta-sim",
+      "ms": 20.44840500002465,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 20,
+      "gates": 230,
+      "simulator": "PRISM-Q",
+      "ms": 13.869460000023537,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "Ferriq",
+      "ms": 8205.975484000191,
+      "error": 1.4654943925052066e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "Qiskit Aer",
+      "ms": 3196.5936110000257,
+      "error": 2.353672812205332e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "qsim",
+      "ms": 1616.829130000042,
+      "error": 0.00025794282300628524,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "Qulacs",
+      "ms": 3358.9818850000484,
+      "error": 2.2648549702353193e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "PennyLane Lightning",
+      "ms": 7749.852787000009,
+      "error": 2.2870594307278225e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "Spinoza",
+      "ms": 3068.419696000092,
+      "error": 0.959783357519581,
+      "correct": false
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "panta-sim",
+      "ms": 484.9567780001962,
+      "error": 2.3314683517128287e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qft",
+      "qubits": 24,
+      "gates": 324,
+      "simulator": "PRISM-Q",
+      "ms": 290.9965700000612,
+      "error": 2.3314683517128287e-14,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "Ferriq",
+      "ms": 1.87536600014937,
+      "error": 1.6653345369377348e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "Qiskit Aer",
+      "ms": 20.42051100011122,
+      "error": 1.6653345369377348e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "qsim",
+      "ms": 7.174034000172469,
+      "error": 9.335480211092317e-08,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "Qulacs",
+      "ms": 6.7202410000390955,
+      "error": 1.6653345369377348e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "PennyLane Lightning",
+      "ms": 15.741577000198959,
+      "error": 1.5543122344752192e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "Spinoza",
+      "ms": 6.345784000131971,
+      "error": 1.3322676295501878e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "panta-sim",
+      "ms": 0.6554869999035873,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 12,
+      "gates": 590,
+      "simulator": "PRISM-Q",
+      "ms": 1.0036520000085147,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "Ferriq",
+      "ms": 21.469330999934755,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "Qiskit Aer",
+      "ms": 48.695062999968286,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "qsim",
+      "ms": 10.901813999907972,
+      "error": 1.0670682493163497e-07,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "Qulacs",
+      "ms": 41.04784900005143,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "PennyLane Lightning",
+      "ms": 37.42880100003276,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "Spinoza",
+      "ms": 140.95742899985453,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "panta-sim",
+      "ms": 4.997362999802135,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 16,
+      "gates": 790,
+      "simulator": "PRISM-Q",
+      "ms": 5.685302000074444,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "Ferriq",
+      "ms": 345.36994999984927,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "Qiskit Aer",
+      "ms": 575.1786850000826,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "qsim",
+      "ms": 55.6608370000049,
+      "error": 7.226183495134819e-06,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "Qulacs",
+      "ms": 513.3368440001504,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "PennyLane Lightning",
+      "ms": 724.4372000000112,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "Spinoza",
+      "ms": 1829.5879559998411,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "panta-sim",
+      "ms": 97.71820800006026,
+      "error": 4.440892098500626e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 20,
+      "gates": 990,
+      "simulator": "PRISM-Q",
+      "ms": 78.1277549999686,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "Ferriq",
+      "ms": 7903.650893000076,
+      "error": 9.547918011776346e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "Qiskit Aer",
+      "ms": 8571.140975999924,
+      "error": 9.769962616701378e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "qsim",
+      "ms": 1368.7730590002047,
+      "error": 0.0004972670327283435,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "Qulacs",
+      "ms": 18733.154928999968,
+      "error": 9.992007221626409e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "PennyLane Lightning",
+      "ms": 25306.217639999886,
+      "error": 9.769962616701378e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "Spinoza",
+      "ms": 32234.294070000033,
+      "error": 9.992007221626409e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "panta-sim",
+      "ms": 2573.697476999996,
+      "error": 9.769962616701378e-15,
+      "correct": true
+    },
+    {
+      "circuit": "random",
+      "qubits": 24,
+      "gates": 1190,
+      "simulator": "PRISM-Q",
+      "ms": 1364.6820199999183,
+      "error": 9.992007221626409e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "Ferriq",
+      "ms": 0.770986000134144,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "Qiskit Aer",
+      "ms": 5.468104000101448,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "qsim",
+      "ms": 5.290509999895221,
+      "error": 1.1935449517608276e-08,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "Qulacs",
+      "ms": 2.4621329998808505,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "PennyLane Lightning",
+      "ms": 7.42942400006541,
+      "error": 1.1102230246251565e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "Spinoza",
+      "ms": 2.2583879999729106,
+      "error": 1.1102230246251565e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "panta-sim",
+      "ms": 0.35253600003670726,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 12,
+      "gates": 210,
+      "simulator": "PRISM-Q",
+      "ms": 0.6113770000411023,
+      "error": 5.551115123125783e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "Ferriq",
+      "ms": 8.488407000186271,
+      "error": 1.1102230246251565e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "Qiskit Aer",
+      "ms": 22.948473000042213,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "qsim",
+      "ms": 5.883429000050455,
+      "error": 5.707255270603895e-07,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "Qulacs",
+      "ms": 7.423008999921876,
+      "error": 6.661338147750939e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "PennyLane Lightning",
+      "ms": 15.52724499993019,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "Spinoza",
+      "ms": 48.28250399987155,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "panta-sim",
+      "ms": 11.396930999808319,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 16,
+      "gates": 282,
+      "simulator": "PRISM-Q",
+      "ms": 3.824383999926795,
+      "error": 8.881784197001252e-16,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "Ferriq",
+      "ms": 84.22299399990152,
+      "error": 2.4424906541753444e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "Qiskit Aer",
+      "ms": 187.4249590000545,
+      "error": 1.9984014443252818e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "qsim",
+      "ms": 31.628342999965753,
+      "error": 3.095523972795888e-05,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "Qulacs",
+      "ms": 122.88666499989631,
+      "error": 1.9984014443252818e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "PennyLane Lightning",
+      "ms": 240.35978900019472,
+      "error": 2.220446049250313e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "Spinoza",
+      "ms": 583.9096959998642,
+      "error": 1.9984014443252818e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "panta-sim",
+      "ms": 51.039269000057175,
+      "error": 2.220446049250313e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 20,
+      "gates": 354,
+      "simulator": "PRISM-Q",
+      "ms": 37.16837599995415,
+      "error": 1.9984014443252818e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "Ferriq",
+      "ms": 1404.6029569999519,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "Qiskit Aer",
+      "ms": 3924.327856000218,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "qsim",
+      "ms": 1076.3939500000106,
+      "error": 0.0012112903110090834,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "Qulacs",
+      "ms": 5941.9181099999605,
+      "error": 1.5543122344752192e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "PennyLane Lightning",
+      "ms": 8805.80070699989,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "Spinoza",
+      "ms": 10583.101055000043,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "panta-sim",
+      "ms": 1143.7736010000208,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "vqe_ansatz",
+      "qubits": 24,
+      "gates": 426,
+      "simulator": "PRISM-Q",
+      "ms": 906.018801999835,
+      "error": 1.7763568394002505e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "Ferriq",
+      "ms": 1.5393979999771545,
+      "error": 3.1086244689504383e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "Qiskit Aer",
+      "ms": 8.360485000139306,
+      "error": 2.886579864025407e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "qsim",
+      "ms": 3.367409000020416,
+      "error": 2.7382411893484004e-08,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "Qulacs",
+      "ms": 1.671669999950609,
+      "error": 2.6645352591003757e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "PennyLane Lightning",
+      "ms": 7.443772999977227,
+      "error": 2.6645352591003757e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "Spinoza",
+      "ms": 1.4675059999262885,
+      "error": 3.1086244689504383e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "panta-sim",
+      "ms": 0.34999500007870665,
+      "error": 2.886579864025407e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 12,
+      "gates": 204,
+      "simulator": "PRISM-Q",
+      "ms": 0.7116599999790196,
+      "error": 2.886579864025407e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "Ferriq",
+      "ms": 10.417856999993091,
+      "error": 2.6645352591003757e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "Qiskit Aer",
+      "ms": 15.873691000024337,
+      "error": 2.4424906541753444e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "qsim",
+      "ms": 5.97050099986518,
+      "error": 8.568868148373099e-08,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "Qulacs",
+      "ms": 7.618323000087912,
+      "error": 2.3314683517128287e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "PennyLane Lightning",
+      "ms": 14.806361999944784,
+      "error": 2.220446049250313e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "Spinoza",
+      "ms": 32.63160599999537,
+      "error": 2.55351295663786e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "panta-sim",
+      "ms": 5.277477000163344,
+      "error": 2.4424906541753444e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 16,
+      "gates": 272,
+      "simulator": "PRISM-Q",
+      "ms": 3.378145000169752,
+      "error": 2.220446049250313e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "Ferriq",
+      "ms": 94.63777399992068,
+      "error": 4.440892098500626e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "Qiskit Aer",
+      "ms": 135.40750400011348,
+      "error": 4.440892098500626e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "qsim",
+      "ms": 34.50522800017097,
+      "error": 6.389729326983229e-06,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "Qulacs",
+      "ms": 159.60770500009858,
+      "error": 4.6629367034256575e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "PennyLane Lightning",
+      "ms": 247.77692600014234,
+      "error": 4.6629367034256575e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "Spinoza",
+      "ms": 433.59161299986226,
+      "error": 4.218847493575595e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "panta-sim",
+      "ms": 40.28137899990725,
+      "error": 4.218847493575595e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 20,
+      "gates": 340,
+      "simulator": "PRISM-Q",
+      "ms": 34.940147000043,
+      "error": 4.773959005888173e-15,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "Ferriq",
+      "ms": 1889.2350019998503,
+      "error": 2.0539125955565396e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "Qiskit Aer",
+      "ms": 3267.589050000197,
+      "error": 2.0650148258027912e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "qsim",
+      "ms": 1012.7191499998389,
+      "error": 0.0007626795174351386,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "Qulacs",
+      "ms": 5038.381313999935,
+      "error": 2.020605904817785e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "PennyLane Lightning",
+      "ms": 8527.631973000098,
+      "error": 2.042810365310288e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "Spinoza",
+      "ms": 8233.533312999953,
+      "error": 2.042810365310288e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "panta-sim",
+      "ms": 1095.6143030000476,
+      "error": 2.098321516541546e-14,
+      "correct": true
+    },
+    {
+      "circuit": "qaoa",
+      "qubits": 24,
+      "gates": 408,
+      "simulator": "PRISM-Q",
+      "ms": 697.6574650000202,
+      "error": 2.0650148258027912e-14,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "Ferriq",
+      "ms": 0.14714499980073015,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "Qiskit Aer",
+      "ms": 1.5192739999747573,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "qsim",
+      "ms": 0.8198829998491419,
+      "error": 2.5376104328955762e-08,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "Qulacs",
+      "ms": 0.14117599994278862,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "PennyLane Lightning",
+      "ms": 1.894466000067041,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "Spinoza",
+      "ms": 0.10786999996525992,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "panta-sim",
+      "ms": 0.14530099997500656,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 12,
+      "gates": 12,
+      "simulator": "PRISM-Q",
+      "ms": 0.1610930000879307,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "Ferriq",
+      "ms": 0.28838299999733863,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "Qiskit Aer",
+      "ms": 6.541968999954406,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "qsim",
+      "ms": 1.8212270001640718,
+      "error": 2.5376104328955762e-08,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "Qulacs",
+      "ms": 0.5567170001086197,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "PennyLane Lightning",
+      "ms": 3.697214000112581,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "Spinoza",
+      "ms": 2.023528999870905,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "panta-sim",
+      "ms": 1.0898619998442882,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 16,
+      "gates": 16,
+      "simulator": "PRISM-Q",
+      "ms": 2.0554180000544875,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "Ferriq",
+      "ms": 2.233589999832475,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "Qiskit Aer",
+      "ms": 43.48285500009297,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "qsim",
+      "ms": 21.13857199992708,
+      "error": 2.5376104328955762e-08,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "Qulacs",
+      "ms": 9.13919899994653,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "PennyLane Lightning",
+      "ms": 35.811170999750175,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "Spinoza",
+      "ms": 13.44027000004644,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "panta-sim",
+      "ms": 5.0882929999716,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 20,
+      "gates": 20,
+      "simulator": "PRISM-Q",
+      "ms": 37.98134599992409,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "Ferriq",
+      "ms": 110.74808900002608,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "Qiskit Aer",
+      "ms": 754.2460099998607,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "qsim",
+      "ms": 791.7148350002208,
+      "error": 2.5376104328955762e-08,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "Qulacs",
+      "ms": 294.03346900016913,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "PennyLane Lightning",
+      "ms": 1060.3588150001997,
+      "error": 0.0,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "Spinoza",
+      "ms": 662.7250030001051,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "panta-sim",
+      "ms": 106.17519200013703,
+      "error": 2.220446049250313e-16,
+      "correct": true
+    },
+    {
+      "circuit": "ghz",
+      "qubits": 24,
+      "gates": 24,
+      "simulator": "PRISM-Q",
+      "ms": 953.1630059996132,
+      "error": 0.0,
+      "correct": true
+    }
+  ]
+}

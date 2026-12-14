@@ -45,9 +45,12 @@ run that part from a Ferriq checkout.
   circuits), shared by the timing and the cross-check
 - `benches/end_to_end.rs`: Criterion timings
 - `examples/xcheck_bench.rs`: prints Ferriq's values for cross-validation
-- `benchmarks/`: the Qiskit, qsim and qulacs baselines, the comparison script
+- `benchmarks/`: the Qiskit, qsim and qulacs baselines, the comparison script,
+  the Qiskit primitives timing (`qiskit_primitives.py`)
   and the chart generators
 - `qasmbench/`: the QASMBench correctness check against Qiskit
+- `comparison/`: Ferriq against seven other state-vector simulators on five
+  circuits at 12 to 24 qubits, with the results and a write-up
 
 ## Correctness on QASMBench
 
